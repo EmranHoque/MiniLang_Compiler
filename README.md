@@ -150,7 +150,7 @@ make test
 
 ---
 
-## Group 11
+## Acknowledgements
 
 | Roll ID | Name |
 |---|---|
